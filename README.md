@@ -1,4 +1,4 @@
-# merveille-of-god-boutique-<!DOCTYPE html>
+# merveille-of-god-boutique
 <html lang="fr">
 <head>
 <meta charset="UTF-8">
